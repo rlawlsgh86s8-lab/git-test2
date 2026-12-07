@@ -12,3 +12,6 @@ git add 파일명
 # git 저장소에 커밋
 git commit -m "새 파일 추가"
 ```
+
+
+# 브런치
